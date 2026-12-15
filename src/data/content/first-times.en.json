@@ -1,0 +1,723 @@
+{
+  "slug": "first-times",
+  "sections": [
+    {
+      "title": "Your first flight",
+      "items": [
+        {
+          "id": "first-times-0-1",
+          "title": "Flying for the first time, from check-in to arrival",
+          "core": "For a direct domestic flight in mainland China, check in, drop bags, go through security, board and collect bags on arrival.",
+          "body": [
+            "Bring the valid ID used to book. Check airport, terminal and recommended arrival time with your airline.",
+            "Ask at the information desk whether there is a first-time passenger service for help finding your way.",
+            "Find Domestic Departures and your flight number on the board. At the counter, show ID, get your boarding pass and check bags.",
+            "After security, confirm your gate on the screens. Wait for boarding, find your seat and follow crew instructions.",
+            "Follow Arrivals. Find your flight’s carousel and match the tag before leaving.",
+            "Case: Tang asks at information, “It’s my first flight. Which desk takes checked bags for this flight?”"
+          ],
+          "tags": [
+            "Flight",
+            "Airport",
+            "Steps"
+          ],
+          "sourceUrl": "https://www.caac.gov.cn/INDEX/HLFW/HKLXCS/202303/t20230316_217602.html"
+        },
+        {
+          "id": "first-times-0-2",
+          "title": "Which terminal and when",
+          "core": "Allow for separate check-in and boarding deadlines.",
+          "body": [
+            "Enter the full airport and terminal name in your map.",
+            "Check airline notices and allow for the trip, lines and walking.",
+            "Case: Min selects Terminal 2 Departures and checks whether the first bus runs early enough."
+          ],
+          "tags": [
+            "Terminal",
+            "Timing"
+          ]
+        },
+        {
+          "id": "first-times-0-3",
+          "title": "What does check-in mean?",
+          "core": "Check-in confirms you for travel and provides a boarding pass.",
+          "body": [
+            "Check the status and whether your electronic pass is accepted at this airport.",
+            "Go to bag drop or a counter for checked luggage or required verification.",
+            "Case: Meng chose a seat but couldn’t find a boarding pass, so he checked with airline staff."
+          ],
+          "tags": [
+            "Check-in",
+            "Boarding"
+          ]
+        },
+        {
+          "id": "first-times-0-4",
+          "title": "Carry-on or checked luggage?",
+          "core": "Look up both allowances for your ticket.",
+          "body": [
+            "Review the airline’s size, weight and item limits. Keep ID and valuables with you.",
+            "Check uncertain items with the airline before travel. Save the baggage receipt.",
+            "Case: Wen checks the bag fee before deciding which suitcase to pack."
+          ],
+          "tags": [
+            "Luggage",
+            "Allowance"
+          ]
+        },
+        {
+          "id": "first-times-0-5",
+          "title": "Finding the right gate",
+          "core": "Match flight number, destination and current gate.",
+          "body": [
+            "Go straight to the gate after security and check its screen.",
+            "Watch for changes and line up when your flight and group are called.",
+            "Case: Ye’s pass says gate 18. The board says 26. Staff confirm the new gate before she moves."
+          ],
+          "tags": [
+            "Gate",
+            "Changes"
+          ]
+        },
+        {
+          "id": "first-times-0-6",
+          "title": "Finding your seat",
+          "core": "The number usually indicates the row and the letter the position.",
+          "body": [
+            "Check labels near the overhead bins or show your pass to the crew.",
+            "Stow bags as directed and fasten your belt. Ask for help with heavy items.",
+            "Case: Tian finds row 22 and checks the diagram for seat A."
+          ],
+          "tags": [
+            "Cabin",
+            "Seat"
+          ]
+        },
+        {
+          "id": "first-times-0-7",
+          "title": "A delay or cancellation",
+          "core": "Confirm your flight status directly with the airline.",
+          "body": [
+            "Monitor announcements and check arrangements before leaving the gate.",
+            "Contact onward providers and keep notices and receipts.",
+            "Case: “My connecting flight is on this booking. Can I rebook here? What happens to my bag?”"
+          ],
+          "tags": [
+            "Delay",
+            "Connections"
+          ]
+        },
+        {
+          "id": "first-times-0-8",
+          "title": "Your bag hasn’t arrived",
+          "core": "Check the carousel by flight number. Contact baggage services before leaving the hall.",
+          "body": [
+            "Look for an oversize pickup point and verify tags.",
+            "Show your pass and baggage receipt. Describe the bag and keep a case number and contact details.",
+            "Case: Shu spots a different name on a similar case and shows staff a photo of hers."
+          ],
+          "tags": [
+            "Arrival",
+            "Baggage"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Your first subway ride",
+      "items": [
+        {
+          "id": "first-times-1-1",
+          "title": "Riding the subway for the first time",
+          "core": "Plan your route, prepare a fare, enter, ride, transfer and exit.",
+          "body": [
+            "Check origin, transfer and destination stops. Follow local screening instructions and get a ticket or local metro code.",
+            "Use the marked entry gate. Follow signs and check the direction and next stop on the platform.",
+            "Let people off first. Follow announcements and displays. Follow Transfer signs until your destination.",
+            "Use the original ticket or same fare code service as directed. Find the numbered or lettered street exit.",
+            "Case: Nan notes “Line 2, three stops, change to Line 5, Exit B” and checks each step."
+          ],
+          "tags": [
+            "Metro",
+            "Subway",
+            "Steps"
+          ],
+          "sourceUrl": "https://www.szmc.net/shentieyunying/yunyingfuwu/changjianwenti/"
+        },
+        {
+          "id": "first-times-1-2",
+          "title": "Buying a ticket without a phone",
+          "core": "Look for a ticket machine or service desk.",
+          "body": [
+            "Choose destination and quantity. Check the fare and accepted payment types.",
+            "Take your ticket and change. Keep the ticket for the exit gate, which may collect it.",
+            "Case: Fang asks, “Which machine takes cash for a single trip?”"
+          ],
+          "tags": [
+            "Tickets",
+            "Cash"
+          ]
+        },
+        {
+          "id": "first-times-1-3",
+          "title": "The gate won’t read your code",
+          "core": "Step aside and check the city and transit mode.",
+          "body": [
+            "Use a supported local metro code and follow scanner instructions.",
+            "If an entry was recorded, ask staff before switching accounts or tickets.",
+            "Case: Zhou learns that he opened a bus code and selects the city’s metro option."
+          ],
+          "tags": [
+            "Code",
+            "Gate"
+          ]
+        },
+        {
+          "id": "first-times-1-4",
+          "title": "Which side of the platform?",
+          "core": "Match the next stop and direction of travel.",
+          "body": [
+            "Find your current station and trace one stop toward your destination.",
+            "Check that this particular branch or express service stops where you need.",
+            "Case: Liang sees the opposite next stop on the display and follows signs to the other side."
+          ],
+          "tags": [
+            "Direction",
+            "Platform"
+          ]
+        },
+        {
+          "id": "first-times-1-5",
+          "title": "Do I exit when changing lines?",
+          "core": "Start by following transfer signs for your next line.",
+          "body": [
+            "For an indoor transfer, walk to the other line and check direction again.",
+            "If a street transfer is indicated, confirm directions and fares with staff.",
+            "Case: At a fork marked Line 3 Transfer and Exit C, Xia heads downstairs for Line 3."
+          ],
+          "tags": [
+            "Transfer",
+            "Route"
+          ]
+        },
+        {
+          "id": "first-times-1-6",
+          "title": "Going the wrong way",
+          "core": "Get off normally at the next stop and check the map.",
+          "body": [
+            "Follow signs to the opposite direction. Stay clear of closing doors.",
+            "For loop lines, last trains or another gate, ask staff.",
+            "Case: “Can I get to the opposite platform inside the station? I need to go back one stop.”"
+          ],
+          "tags": [
+            "Mistake",
+            "Direction"
+          ]
+        },
+        {
+          "id": "first-times-1-7",
+          "title": "Choosing a street exit",
+          "core": "Check the neighborhood map in the concourse.",
+          "body": [
+            "Match exits with intersections and landmarks.",
+            "Confirm where an elevator reaches street level. Ask about alternatives for closures.",
+            "Case: Xu picks Exit D with an elevator to reach the hospital rather than crossing a footbridge."
+          ],
+          "tags": [
+            "Exit",
+            "Elevator"
+          ]
+        },
+        {
+          "id": "first-times-1-8",
+          "title": "Your phone dies before exit",
+          "core": "Go to the service desk near the gates.",
+          "body": [
+            "Tell staff the origin, approximate time and fare app.",
+            "Follow instructions to complete the trip record. Keep receipts.",
+            "Case: “I scanned in at Stadium Station. My battery died. Could you help me exit?”"
+          ],
+          "tags": [
+            "Battery",
+            "Support"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Rail and city travel",
+      "items": [
+        {
+          "id": "first-times-2-1",
+          "title": "Taking a high-speed train",
+          "core": "Check the station, verify ID, clear security, wait, check in at the gate, board and exit.",
+          "body": [
+            "Read the full departure station, train number and date. Bring the original valid booking ID. Allow time for screening and walking.",
+            "Find the gate by train number and check the cutoff. Use a staffed lane if needed.",
+            "Follow platform signs to your coach and seat. Bring all bags and use your ID at the exit.",
+            "Case: An checks the stops when the train’s final destination differs from her stop."
+          ],
+          "tags": [
+            "Train",
+            "Rail",
+            "Boarding"
+          ],
+          "sourceUrl": "https://kyfw.12306.cn/otn/gonggao/enterAndExit.html"
+        },
+        {
+          "id": "first-times-2-2",
+          "title": "Changing trains",
+          "core": "Look for transfer signs and check your next station name.",
+          "body": [
+            "Allow separate travel between different stations.",
+            "Ask about internal transfers, then locate the next gate by train number.",
+            "Case: “My next train leaves here too. Where is the transfer passage?”"
+          ],
+          "tags": [
+            "Rail",
+            "Transfer"
+          ]
+        },
+        {
+          "id": "first-times-2-3",
+          "title": "Taking a bus",
+          "core": "Check the next stop for your direction.",
+          "body": [
+            "Match the route and destination. Follow local fare instructions.",
+            "Watch the stop display, request a stop if needed and check whether to tap out.",
+            "Case: “Does this go to the cultural center? Do I tap again when I get off?”"
+          ],
+          "tags": [
+            "Bus",
+            "Fares"
+          ]
+        },
+        {
+          "id": "first-times-2-4",
+          "title": "Booking a ride",
+          "core": "Pick an identifiable permitted pickup point.",
+          "body": [
+            "Match the plate, vehicle and driver with the app before boarding. Decline a mismatch.",
+            "Buckle up, check the receipt and look for belongings before leaving.",
+            "Case: Xu sends “Level two, east side, pillar six” and checks the arriving plate."
+          ],
+          "tags": [
+            "Taxi",
+            "Rideshare"
+          ]
+        },
+        {
+          "id": "first-times-2-5",
+          "title": "Bike sharing",
+          "core": "Check the service area, parking zones and pricing first.",
+          "body": [
+            "Check tires, brakes and seat. Report a faulty bike and choose another.",
+            "Follow local riding rules. Park where permitted, lock and confirm the trip ended.",
+            "Case: Fan spots a restricted destination and parks at an approved rack nearby."
+          ],
+          "tags": [
+            "Bike",
+            "Parking"
+          ]
+        },
+        {
+          "id": "first-times-2-6",
+          "title": "Taking a coach",
+          "core": "Match the station and departure on your ticket.",
+          "body": [
+            "Confirm the boarding point, ticket requirements and time. Check the board.",
+            "Verify the stop, buckle up and note the plate and departure time at breaks.",
+            "Case: “Does this coach stop at South Station? Which compartment takes my suitcase?”"
+          ],
+          "tags": [
+            "Coach",
+            "Bus"
+          ]
+        },
+        {
+          "id": "first-times-2-7",
+          "title": "Meeting an arriving passenger",
+          "core": "Agree on an exit and a landmark.",
+          "body": [
+            "Check the actual arrival station and time. Choose a public meeting spot.",
+            "Send the floor, exit and landmark. Decide who stays put if separated.",
+            "Case: “West exit, arrivals level. I’m in green by the shop on your right after the gates.”"
+          ],
+          "tags": [
+            "Station",
+            "Meetup"
+          ]
+        },
+        {
+          "id": "first-times-2-8",
+          "title": "Luggage storage",
+          "core": "Check closing time and fees.",
+          "body": [
+            "Review size and restrictions. Keep ID and valuables with you.",
+            "Note the floor and locker, keep the receipt private and check the locker after pickup.",
+            "Case: “Can I still get in to collect my bag at ten tonight?”"
+          ],
+          "tags": [
+            "Storage",
+            "Travel"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Staying away and moving out",
+      "items": [
+        {
+          "id": "first-times-3-1",
+          "title": "Checking into a hotel",
+          "core": "Give the booking name, date and required guest IDs at reception.",
+          "body": [
+            "Confirm the branch, room type, nights, total, deposit and checkout time.",
+            "Ask about elevator access. Check locks and facilities and report issues.",
+            "Case: “I prepaid for one night online. Could you confirm tomorrow’s checkout time?”"
+          ],
+          "tags": [
+            "Hotel",
+            "Check-in"
+          ]
+        },
+        {
+          "id": "first-times-3-2",
+          "title": "Checking out",
+          "core": "Collect belongings before settling at reception.",
+          "body": [
+            "Check sockets, safe, bathroom and bedside. Return the card and confirm charges and deposit return.",
+            "Ask about bag storage hours, cost and receipt.",
+            "Case: “Could I leave my suitcase until four? Where do I collect it?”"
+          ],
+          "tags": [
+            "Checkout",
+            "Storage"
+          ]
+        },
+        {
+          "id": "first-times-3-3",
+          "title": "Viewing a rental",
+          "core": "Visit with a checklist before paying.",
+          "body": [
+            "Arrange a daylight viewing, share the address with someone you trust and verify authority to rent.",
+            "Check water pressure, locks and appliances. Confirm all costs and document agreements.",
+            "Case: “What costs come on top of rent? Who arranges repairs if the AC breaks?”"
+          ],
+          "tags": [
+            "Rental",
+            "Viewing"
+          ]
+        },
+        {
+          "id": "first-times-3-4",
+          "title": "Getting keys to a rental",
+          "core": "Record the condition at handover.",
+          "body": [
+            "Read meters, count keys and furnishings together and photograph existing damage.",
+            "Confirm payment, maintenance and access arrangements. Keep the agreed inventory.",
+            "Case: Ning and the owner document chipped paint in the handover notes."
+          ],
+          "tags": [
+            "Rental",
+            "Keys"
+          ]
+        },
+        {
+          "id": "first-times-3-5",
+          "title": "Hiring movers",
+          "core": "Use the same inventory for every quote.",
+          "body": [
+            "Describe stairs, lifts, parking distance and large pieces.",
+            "Check assembly, waiting charges and extras. Count boxes and inspect before sign-off.",
+            "Case: Jo sends wardrobe dimensions and requests assembly costs in both quotes."
+          ],
+          "tags": [
+            "Moving",
+            "Quotes"
+          ]
+        },
+        {
+          "id": "first-times-3-6",
+          "title": "Using a laundromat",
+          "core": "Read clothing labels and machine instructions.",
+          "body": [
+            "Empty pockets, separate colors and check whether detergent is included.",
+            "Check cycle, machine number and price. Set a pickup reminder and check care labels before drying.",
+            "Case: Yu air-dries a sweater and puts only the towels in the dryer."
+          ],
+          "tags": [
+            "Laundry",
+            "Self-service"
+          ]
+        },
+        {
+          "id": "first-times-3-7",
+          "title": "Shopping at a produce market",
+          "core": "Ask about the pricing unit before ordering.",
+          "body": [
+            "Check whether it’s per jin, kilogram, bunch or item. Give a budget for a small amount.",
+            "Check weight, total and recipient before paying.",
+            "Case: “How much per jin for tomatoes? Two will do for one person.”"
+          ],
+          "tags": [
+            "Market",
+            "Produce"
+          ]
+        },
+        {
+          "id": "first-times-3-8",
+          "title": "Booking a repair visit",
+          "core": "Describe the fault and model and check the callout fee.",
+          "body": [
+            "Use the building or manufacturer’s official contact. Confirm time and technician details.",
+            "Approve a quote before work. Test the result and keep the receipt.",
+            "Case: “If I decide against repair, is there only a callout fee? Please list the parts first.”"
+          ],
+          "tags": [
+            "Repair",
+            "Service"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Clinics and public services",
+      "items": [
+        {
+          "id": "first-times-4-1",
+          "title": "Visiting a clinic alone",
+          "core": "For a routine visit, register, check in, wait, see the clinician and follow instructions for payment, tests or medication.",
+          "body": [
+            "Check campus, department, time and documents with the hospital. Bring insurance details, past reports and your medication list.",
+            "Ask the information desk about departments. Check in and watch the queue. Seek help immediately for urgent problems.",
+            "Ask about tests, results and follow-up. Have the pharmacist explain instructions.",
+            "Case: “I booked online. Where do I check in? Should I return here after my tests?”"
+          ],
+          "tags": [
+            "Hospital",
+            "Clinic",
+            "Registration"
+          ],
+          "sourceUrl": "https://www.qingdao.gov.cn/ywdt/zwzl/ggqsydwgk/wsjk_208049/yy/qdsslyy/zlfw/jzxz/202309/t20230907_7456017.shtml"
+        },
+        {
+          "id": "first-times-4-2",
+          "title": "Going for a test",
+          "core": "Confirm the location, time and preparation.",
+          "body": [
+            "Ask the clinician about food, fluids and medication. Never stop medication on your own.",
+            "Check in as instructed. Ask about results and follow-up.",
+            "Case: “These tests are in different buildings. Is either time-sensitive? Which comes first?”"
+          ],
+          "tags": [
+            "Tests",
+            "Results"
+          ]
+        },
+        {
+          "id": "first-times-4-3",
+          "title": "Collecting a prescription",
+          "core": "Find the pharmacy and window on your receipt. Watch the queue.",
+          "body": [
+            "Show the required documents and verify the name, medicines and quantities.",
+            "Ask the pharmacist about unclear directions. Keep the labels.",
+            "Case: “These names look similar. Could you write each set of instructions on its bag?”"
+          ],
+          "tags": [
+            "Pharmacy",
+            "Pickup"
+          ]
+        },
+        {
+          "id": "first-times-4-4",
+          "title": "Visiting a public service center",
+          "core": "Look up the correct branch, documents and appointment rules.",
+          "body": [
+            "Check original and copy requirements on the official site.",
+            "Ask at reception, take a number and keep the receipt and collection instructions.",
+            "Case: “Which queue handles address changes? Can I print a missing document here?”"
+          ],
+          "tags": [
+            "Services",
+            "Documents"
+          ]
+        },
+        {
+          "id": "first-times-4-5",
+          "title": "Getting a library card",
+          "core": "Check whether entry reservations and borrowing cards are separate.",
+          "body": [
+            "Look up hours, documents and loan rules. Find the reader service desk.",
+            "Check due dates, renewals and return locations.",
+            "Case: “Can I borrow today after signing up? Which machine takes returns?”"
+          ],
+          "tags": [
+            "Library",
+            "Books"
+          ]
+        },
+        {
+          "id": "first-times-4-6",
+          "title": "Sending a parcel",
+          "core": "Verify the address, contents restrictions and cost.",
+          "body": [
+            "Use an official counter or pickup. Prepare required ID and allow inspection before sealing.",
+            "Check postage, packaging and optional coverage. Keep the tracking number.",
+            "Case: “Can you pad this cup? How much for packaging and shipping separately?”"
+          ],
+          "tags": [
+            "Shipping",
+            "Parcel"
+          ]
+        },
+        {
+          "id": "first-times-4-7",
+          "title": "Returning an online purchase",
+          "core": "Check the return window and method in the original order.",
+          "body": [
+            "Submit a request, wait for official instructions and photograph the item and accessories.",
+            "Check the tracking link and refund progress within the order.",
+            "Case: Lu sees the return number in the order after pickup and keeps the receipt."
+          ],
+          "tags": [
+            "Returns",
+            "Shopping"
+          ]
+        },
+        {
+          "id": "first-times-4-8",
+          "title": "Using lost and found",
+          "core": "Note when and where you last saw the item.",
+          "body": [
+            "Contact the official venue or transit desk with identifying details.",
+            "Leave contact information, keep the report number and check pickup requirements.",
+            "Case: Qing reports an umbrella left on a train with the train, coach and seat numbers."
+          ],
+          "tags": [
+            "Lost",
+            "Property"
+          ],
+          "sourceUrl": "https://www.12306.cn/index/"
+        }
+      ]
+    },
+    {
+      "title": "Leisure and new experiences",
+      "items": [
+        {
+          "id": "first-times-5-1",
+          "title": "Going to a cinema alone",
+          "core": "Check the branch, date, time and auditorium.",
+          "body": [
+            "Collect or display your ticket and find the hall and row.",
+            "Silence your phone. Check the seat and cup holder on the way out.",
+            "Case: Bai reads “Hall 6, row 8, seat 9” and finds the hall before looking for the row."
+          ],
+          "tags": [
+            "Cinema",
+            "Ticket"
+          ]
+        },
+        {
+          "id": "first-times-5-2",
+          "title": "Visiting a museum",
+          "core": "Check opening days, reservation slots and ID.",
+          "body": [
+            "Look up entrances, lockers and photo rules. Pick up a map.",
+            "Choose a few galleries and allow time for breaks and bag collection.",
+            "Case: “Which floor has the ceramics? How do I get back to the lockers?”"
+          ],
+          "tags": [
+            "Museum",
+            "Visit"
+          ]
+        },
+        {
+          "id": "first-times-5-3",
+          "title": "Going to a gym",
+          "core": "Find lockers, changing rooms and staff first.",
+          "body": [
+            "Check day fees, towel and lock rules. Bring water and suitable shoes.",
+            "Ask for equipment demonstrations and clean up afterward.",
+            "Case: “It’s my first time. Could you show me the changing rooms and water fountain?”"
+          ],
+          "tags": [
+            "Gym",
+            "Fitness"
+          ]
+        },
+        {
+          "id": "first-times-5-4",
+          "title": "Going to a public pool",
+          "core": "Check hours, entry and equipment requirements.",
+          "body": [
+            "Find depth signs, lane designations and lifeguards. Follow shower rules.",
+            "Beginners can arrange supervised lessons. Don’t try swimming alone.",
+            "Case: “Where does the adult beginner class meet? Do I need my own swim cap?”"
+          ],
+          "tags": [
+            "Pool",
+            "Swimming"
+          ]
+        },
+        {
+          "id": "first-times-5-5",
+          "title": "Ordering at a coffee shop",
+          "core": "Describe what you like in everyday words.",
+          "body": [
+            "Specify temperature, size and milk. Ask about ingredients for allergies.",
+            "Confirm the price and listen for your name or number.",
+            "Case: “Something hot with milk and no added sugar, please. Would a small latte work?”"
+          ],
+          "tags": [
+            "Coffee",
+            "Ordering"
+          ]
+        },
+        {
+          "id": "first-times-5-6",
+          "title": "Going for a haircut alone",
+          "core": "Agree on services and price before length.",
+          "body": [
+            "Bring a reference and point out what to keep.",
+            "Ask for a small trim first. Decline unwanted extras.",
+            "Case: “Just the wash, cut and dry. Please leave some length around my ears and show me.”"
+          ],
+          "tags": [
+            "Haircut",
+            "Price"
+          ]
+        },
+        {
+          "id": "first-times-5-7",
+          "title": "Attending a live show",
+          "core": "Check the entrance, ticket requirements and venue restrictions.",
+          "body": [
+            "Plan the trip home and a meeting point.",
+            "Find your section, observe recording rules and follow exit directions.",
+            "Case: Yuan checks the last subway and arranges an alternative pickup point."
+          ],
+          "tags": [
+            "Concert",
+            "Venue"
+          ]
+        },
+        {
+          "id": "first-times-5-8",
+          "title": "Joining a hobby group",
+          "core": "Check the venue, cost and supplies for beginners.",
+          "body": [
+            "Ask the organizer where to check in and how long it lasts.",
+            "Try one small task and return shared materials before leaving.",
+            "Case: “I’m new here. Which table explains the rules? Can I watch a round?”"
+          ],
+          "tags": [
+            "Groups",
+            "Hobbies"
+          ]
+        }
+      ]
+    }
+  ]
+}

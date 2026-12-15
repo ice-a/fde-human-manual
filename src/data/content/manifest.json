@@ -54,5 +54,13 @@
   "travel": {
     "count": 72,
     "sections": 4
+  },
+  "social-anxiety": {
+    "count": 100,
+    "sections": 10
+  },
+  "first-times": {
+    "count": 48,
+    "sections": 6
   }
 }

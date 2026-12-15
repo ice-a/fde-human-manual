@@ -13,16 +13,20 @@ function Router() {
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'auto' })
-  }, [route.page, route.slug])
+  }, [route.page, route.slug, route.itemId])
 
   return (
     <>
       <Header page={route.page} />
       <main id="main">
-        {route.page === 'home' && <Home />}
-        {route.page === 'guide' && <Guide slug={route.slug} />}
+        {(route.page === 'home' || route.page === 'saved') && (
+          <Home key={route.page} savedOnly={route.page === 'saved'} />
+        )}
+        {route.page === 'guide' && (
+          <Guide key={JSON.stringify(route)} slug={route.slug} itemId={route.itemId} />
+        )}
         {route.page === 'about' && <About />}
-        {route.page === 'sites' && <Sites />}
+        {route.page === 'sites' && <Sites key={route.slug || 'sites'} repos={route.slug === 'repos'} />}
         {route.page === 'missing' && <Guide />}
       </main>
       <Footer />

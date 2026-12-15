@@ -32,16 +32,24 @@ const LocaleContext = createContext<LocaleContextValue | null>(null)
 const STORAGE_KEY = 'human-manual-locale'
 
 function detectLocale(): Locale {
-  const saved = localStorage.getItem(STORAGE_KEY)
-  return isLocale(saved) ? saved : 'zh-CN'
+  try {
+    const saved = localStorage.getItem(STORAGE_KEY)
+    return isLocale(saved) ? saved : 'zh-CN'
+  } catch {
+    return 'zh-CN'
+  }
 }
 
 export function LocaleProvider({ children }: { children: ReactNode }) {
   const [locale, setLocale] = useState<Locale>(detectLocale)
 
   useEffect(() => {
-    localStorage.setItem(STORAGE_KEY, locale)
     document.documentElement.lang = locale
+    try {
+      localStorage.setItem(STORAGE_KEY, locale)
+    } catch {
+      // Keep the selected language for this session when storage is disabled.
+    }
   }, [locale])
 
   const value = useMemo<LocaleContextValue>(() => {

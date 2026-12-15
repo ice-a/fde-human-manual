@@ -1,47 +1,112 @@
 {
   "title": "我的站点",
   "titleEn": "My Sites",
-  "description": "我在用的站点、工具与账号入口。配置来自公开 Gist，可直接编辑，不需要改代码。",
-  "descriptionEn": "Sites, tools and profiles I use. Loaded from a public Gist — edit the Gist to update without redeploying.",
+  "description": "爱喝水的木子的个人网站、开源项目与常用工具。",
+  "descriptionEn": "Muzi’s websites, public repositories and everyday tools.",
   "groups": [
     {
       "name": "个人站点",
-      "nameEn": "Personal Sites",
+      "nameEn": "Personal sites",
       "items": [
-        { "name": "个人主页", "nameEn": "Homepage", "url": "https://home.020417.xyz/", "desc": "爱喝水的木子，存在即合理", "descEn": "Personal homepage and service entry" },
-        { "name": "渡口", "nameEn": "Ferry", "url": "https://020417.xyz/", "desc": "站点导航 + AI 资源 + 站内文章", "descEn": "Site directory, AI resources and articles" },
-        { "name": "博客", "nameEn": "Blog", "url": "https://ice-a.github.io/less_is_more_cn/", "desc": "技术笔记：爬虫逆向、AST、AI 实践", "descEn": "Tech notes on crawling, reverse engineering and AI" },
-        { "name": "博客 RSS", "nameEn": "Blog RSS", "url": "https://ice-a.github.io/less_is_more_cn/feed.rss", "desc": "订阅更新", "descEn": "Subscribe to updates" },
-        { "name": "人间使用手册", "nameEn": "Human Manual", "url": "https://guide.020417.xyz/", "desc": "本项目：十四册生活主题索引", "descEn": "This site: fourteen volumes of practical guides" },
-        { "name": "GitHub", "nameEn": "GitHub", "url": "https://github.com/ice-a", "desc": "代码仓库与开源项目", "descEn": "Repositories and open-source projects" }
+        { "name": "爱喝水的木子", "nameEn": "Muzi’s blog", "url": "https://020417.xyz/", "desc": "技术博客、工具推荐与日常记录", "descEn": "Technical notes, tool reviews and personal posts", "icon": "journal", "repo": "ice-a/less_is_more_cn" },
+        { "name": "渡口", "nameEn": "Ferry", "url": "https://nav.020417.xyz/", "desc": "常用网站、AI 资源和文章导航", "descEn": "A collection of sites, AI resources and articles", "icon": "compass", "repo": "ice-a/fde-ferry" },
+        { "name": "生活小抄", "nameEn": "Life Notes", "url": "https://guide.020417.xyz/", "desc": "坐飞机、乘地铁、看病挂号等生活指南", "descEn": "Everyday guides, from first flights to doctor visits", "icon": "book", "repo": "ice-a/fde-human-manual", "pages": "https://ice-a.github.io/fde-human-manual/" },
+        { "name": "旧版博客", "nameEn": "Blog archive", "url": "https://ice-a.github.io/", "desc": "早期博客文章与个人站点记录", "descEn": "Earlier posts and links to past projects", "icon": "book", "repo": "ice-a/ice-a.github.io" },
+        { "name": "博客 RSS", "nameEn": "Blog RSS", "url": "https://020417.xyz/feed.rss", "desc": "订阅爱喝水的木子的最新文章", "descEn": "Subscribe to new posts from Muzi’s blog", "icon": "rss" },
+        { "name": "GitHub · ice-a", "nameEn": "GitHub · ice-a", "url": "https://github.com/ice-a", "desc": "代码仓库与开源项目", "descEn": "Repositories and open-source projects", "icon": "github" },
+        { "name": "GitHub 个人介绍", "nameEn": "GitHub profile README", "desc": "个人简介与项目索引", "descEn": "My profile and featured projects", "icon": "github", "repo": "ice-a/ice-a" },
+        { "name": "博客评论", "nameEn": "Blog comments", "desc": "博客文章的讨论区", "descEn": "Discussions for blog posts", "icon": "chat", "repo": "ice-a/blog-comments" }
       ]
     },
     {
-      "name": "实用工具",
-      "nameEn": "Utilities",
+      "name": "效率与办公",
+      "nameEn": "Productivity",
       "items": [
-        { "name": "Web 探测", "nameEn": "Web Probe", "url": "https://web.020417.xyz/", "desc": "网站信息在线检测", "descEn": "Online website information checker" },
-        { "name": "GitHub 日榜", "nameEn": "GitHub Trending", "url": "https://info.020417.xyz/", "desc": "Trending 日周月榜与历史留存", "descEn": "Daily, weekly and monthly trending archives" },
-        { "name": "缠论看板", "nameEn": "Market Board", "url": "https://pan.020417.xyz/", "desc": "缠论 × 动量二维共振观察看板", "descEn": "Chan theory and momentum dashboard" },
-        { "name": "短链生成器", "nameEn": "Short Links", "url": "https://l.020417.xyz/", "desc": "短链接生成服务", "descEn": "Short link generator" },
-        { "name": "图床服务", "nameEn": "Image Host", "url": "https://img.020417.xyz", "desc": "图片托管服务", "descEn": "Image hosting service" },
-        { "name": "订阅转换", "nameEn": "Subscription Converter", "url": "https://sub.020417.xyz/", "desc": "基于 Cloudflare 的订阅转换与管理", "descEn": "Cloudflare-based subscription converter" },
-        { "name": "导航门户", "nameEn": "Nav Portal", "url": "https://nav.020417.xyz/", "desc": "导航门户", "descEn": "Navigation portal" },
-        { "name": "动作图鉴", "nameEn": "FitAtlas", "url": "https://sport.hlds.fun/", "desc": "1,324 个健身动作，多语言分步说明", "descEn": "1,324 exercises with step-by-step guides" },
-        { "name": "识图", "nameEn": "Image Search", "url": "https://avscan.cc/", "desc": "以图搜番号", "descEn": "Reverse image search" },
-        { "name": "逍遥旅行", "nameEn": "Travel Guide", "url": "https://xiaoyao-travel.vercel.app/", "desc": "旅行规划与记录", "descEn": "Travel planning and notes" },
-        { "name": "Markdown 编辑器", "nameEn": "Markdown Editor", "url": "https://md.lideshan.cn/", "desc": "在线 Markdown 编辑", "descEn": "Online Markdown editor" }
+        { "name": "FDE 清单", "nameEn": "FDE To-do", "url": "https://ice-a.github.io/fde-todo/", "desc": "安排待办事项，数据保存在本机", "descEn": "Manage your to-do list with local storage", "icon": "check", "repo": "ice-a/fde-todo" },
+        { "name": "物记", "nameEn": "Wuji", "url": "https://ice-a.github.io/fde-message/", "desc": "记录自己在用的站点、订阅和设备", "descEn": "Keep track of sites, subscriptions and devices", "icon": "box", "repo": "ice-a/fde-message" },
+        { "name": "离线剪贴板工具箱", "nameEn": "fde-clip", "url": "https://ice-a.github.io/fde-clip/", "desc": "查找剪贴板历史，转换编码和格式化文本", "descEn": "Search clipboard history, convert encodings and format text", "icon": "clip", "repo": "ice-a/fde-clip" },
+        { "name": "哨塔", "nameEn": "Watchtower", "url": "https://ice-a.github.io/fde-message-watch/", "desc": "关注网页内容，在页面发生变化时收到通知", "descEn": "Get notified when the content of a page changes", "icon": "bell", "repo": "ice-a/fde-message-watch" },
+        { "name": "绩效与工作量台账", "nameEn": "Open Performance Ledger", "url": "https://ice-a.github.io/fde-performance-system/", "desc": "汇总项目进度、团队工时和绩效记录", "descEn": "Track project progress, team hours and performance", "icon": "chart", "repo": "ice-a/fde-performance-system" },
+        { "name": "个人简历生成器", "nameEn": "Résumé builder", "desc": "编辑个人经历，制作简历", "descEn": "Turn your work history into a résumé", "icon": "pen", "repo": "ice-a/work" }
+      ]
+    },
+    {
+      "name": "AI 与开发",
+      "nameEn": "AI and development",
+      "items": [
+        { "name": "Session Bridge", "nameEn": "Session Bridge", "url": "https://ice-a.github.io/fde-session/", "desc": "在不同 AI 编程工具之间迁移和接续对话", "descEn": "Move conversations between AI coding tools", "icon": "chat", "repo": "ice-a/fde-session" },
+        { "name": "Relay MCP", "nameEn": "Relay MCP", "url": "https://ice-a.github.io/fde-tools-relay-mcp-agent/", "desc": "给多个 AI 助手分配任务，共享本地知识库", "descEn": "Coordinate AI agents and share a local knowledge base", "icon": "network", "repo": "ice-a/fde-tools-relay-mcp-agent" },
+        { "name": "FDE Tools", "nameEn": "FDE Tools", "desc": "在桌面上切换 AI 模型，聊天、绘图和管理工具", "descEn": "A desktop workspace for AI chats, image generation and tools", "icon": "chat", "repo": "ice-a/fde-tools" },
+        { "name": "RapidDoc", "nameEn": "RapidDoc", "desc": "解析文档，用 RAG 检索文档内容", "descEn": "Parse documents and retrieve passages with RAG", "icon": "book", "repo": "ice-a/rag_demo" },
+        { "name": "模型验证工具", "nameEn": "Model verification", "desc": "核对 AI 模型的响应表现", "descEn": "Compare AI model responses", "icon": "check", "repo": "ice-a/verify_model" },
+        { "name": "Relay MCP 服务", "nameEn": "Relay MCP server", "desc": "在编程助手之间交接任务的本地服务", "descEn": "A local service for handing tasks between coding assistants", "icon": "network", "repo": "ice-a/fde-tools-relay-mcp" },
+        { "name": "代码片段集", "nameEn": "Shared code", "desc": "分享可复用的 Python 工具与示例", "descEn": "Reusable Python utilities and examples", "icon": "code", "repo": "ice-a/share_code" },
+        { "name": "Spider Skills", "nameEn": "Spider Skills", "desc": "开发技能与参考资料集", "descEn": "A collection of development skills and reference notes", "icon": "layout", "repo": "ice-a/spider-skills" }
+      ]
+    },
+    {
+      "name": "写作与发布",
+      "nameEn": "Writing and publishing",
+      "items": [
+        { "name": "墨笺", "nameEn": "Inkdown", "url": "https://ice-a.github.io/inkdown/", "desc": "在本地写 Markdown，预览排版并发布到多个平台", "descEn": "Write Markdown locally, preview layouts and publish to multiple platforms", "icon": "journal", "repo": "ice-a/inkdown" },
+        { "name": "墨案", "nameEn": "InkCase", "url": "https://ice-a.github.io/fde-novel-plat/", "desc": "整理人物、大纲和伏笔，预览小说写作工作台", "descEn": "Outline a novel and track characters and plot threads", "icon": "pen", "repo": "ice-a/fde-novel-plat" },
+        { "name": "WeMD", "nameEn": "WeMD", "desc": "用 Markdown 编辑和排版公众号文章", "descEn": "A Markdown editor for WeChat articles", "icon": "journal", "repo": "ice-a/WeMD", "forkOf": "tenngoxars/WeMD" }
+      ]
+    },
+    {
+      "name": "数据与订阅",
+      "nameEn": "Data and alerts",
+      "items": [
+        { "name": "观澜志 · GitHub 日榜", "nameEn": "GitHub Trending", "url": "https://info.020417.xyz/", "desc": "查看 GitHub 热门项目的日榜、周榜和月榜", "descEn": "Daily, weekly and monthly trending archives", "icon": "trending", "repo": "ice-a/fde-github-trading", "pages": "https://ice-a.github.io/fde-github-trading/" },
+        { "name": "VPS 报价单", "nameEn": "VPS price list", "url": "https://vps.020417.xyz/", "desc": "对比不同服务商的服务器配置与报价", "descEn": "Compare server specifications and prices across providers", "icon": "server", "repo": "ice-a/fde-aff-vpsls", "pages": "https://ice-a.github.io/fde-aff-vpsls/" },
+        { "name": "iOS 限免监控", "nameEn": "iOS App Deals", "url": "https://ice-a.github.io/fde-ios-deals/", "desc": "查看 App Store 限时免费应用", "descEn": "Browse temporarily free apps on the App Store", "icon": "bell", "repo": "ice-a/fde-ios-deals" },
+        { "name": "喜 +1", "nameEn": "Free game alerts", "desc": "查看 Epic 和 Steam 限时免费游戏", "descEn": "Limited-time free games on Epic and Steam", "icon": "game", "repo": "ice-a/loveandone", "url": "https://ice-a.github.io/loveandone/" },
+        { "name": "每日优惠情报", "nameEn": "Deal Radar", "url": "https://ice-a.github.io/deal-radar/", "desc": "按来源和类别查找软件、游戏等优惠", "descEn": "Find software and game deals by source and category", "icon": "tag", "repo": "ice-a/deal-radar", "forkOf": "yuqtai/deal-radar" },
+        { "name": "缠论看板", "nameEn": "Market dashboard", "desc": "查看缠论与动量指标的变化", "descEn": "Chan theory and momentum dashboard", "icon": "chart", "repo": "ice-a/fde-chan-dashboard" },
+        { "name": "Umami", "nameEn": "Umami", "desc": "查看网站访问量和流量来源", "descEn": "Website traffic and referral analytics", "icon": "trending", "repo": "ice-a/umami", "forkOf": "umami-software/umami" }
+      ]
+    },
+    {
+      "name": "网站工具",
+      "nameEn": "Web utilities",
+      "items": [
+        { "name": "短链生成器", "nameEn": "Short Links", "url": "https://l.020417.xyz/", "desc": "短链接生成服务", "descEn": "Short link generator", "icon": "link" },
+        { "name": "图床服务", "nameEn": "Image Host", "url": "https://img.020417.xyz/", "desc": "图片托管服务", "descEn": "Image hosting service", "icon": "image", "repo": "ice-a/CloudFlare-ImgBed", "forkOf": "MarSeventh/CloudFlare-ImgBed" },
+        { "name": "Web 探测", "nameEn": "Web Probe", "url": "https://web.020417.xyz/", "desc": "网站信息在线检测", "descEn": "Online website information checker", "icon": "globe" },
+        { "name": "订阅转换", "nameEn": "Subscription Converter", "url": "https://sub.020417.xyz/", "desc": "基于 Cloudflare 的订阅转换与管理", "descEn": "Cloudflare-based subscription converter", "icon": "rss", "repo": "ice-a/MiSub", "forkOf": "imzyb/MiSub" },
+        { "name": "Sublink Worker", "nameEn": "Sublink Worker", "desc": "整理和转换订阅链接", "descEn": "Organize and convert subscription links", "icon": "link", "repo": "ice-a/sublink-worker" }
+      ]
+    },
+    {
+      "name": "生活与娱乐",
+      "nameEn": "Life and leisure",
+      "items": [
+        { "name": "逍遥游", "nameEn": "Xiaoyao Travel", "desc": "规划旅程，记录旅行见闻", "descEn": "Plan trips and keep travel notes", "icon": "plane", "repo": "ice-a/xiaoyaotravel" },
+        { "name": "缪斯壁库", "nameEn": "WallMuse", "desc": "浏览与收藏壁纸", "descEn": "Browse and collect wallpapers", "icon": "image", "repo": "ice-a/WallMuse" },
+        { "name": "PokéBonk", "nameEn": "PokéBonk", "desc": "浏览器里的回合制冒险游戏", "descEn": "A turn-based adventure for the browser", "icon": "game", "repo": "ice-a/pokebonk" },
+        { "name": "情话宝典", "nameEn": "Love notes", "desc": "情话文本数据集", "descEn": "A collection of romantic phrases", "icon": "chat", "repo": "ice-a/qhbd_dataset_data" }
+      ]
+    },
+    {
+      "name": "影音与图像",
+      "nameEn": "Media and images",
+      "items": [
+        { "name": "识图", "nameEn": "Image Search", "url": "https://avscan.cc/", "desc": "以图搜番号", "descEn": "Reverse image search", "icon": "scan" },
+        { "name": "Miyabi", "nameEn": "Miyabi", "desc": "管理本地影音目录与 Emby 媒体库", "descEn": "Organize local videos and an Emby library", "icon": "video", "repo": "ice-a/miyabi" },
+        { "name": "BT 种子预览台", "nameEn": "BT preview", "desc": "搜索和预览种子文件信息", "descEn": "Search and preview torrent metadata", "icon": "scan", "repo": "ice-a/bt" },
+        { "name": "Javbus SSR", "nameEn": "Javbus SSR", "desc": "使用服务端渲染的影视目录", "descEn": "A server-rendered media catalog", "icon": "layout", "repo": "ice-a/free-av-javbus" },
+        { "name": "AID Studio", "nameEn": "AID Studio", "desc": "AI 漫剧与短片创作工作台", "descEn": "A workspace for AI-assisted comics and short films", "icon": "video", "repo": "ice-a/aid-studio", "forkOf": "shijue-aid/aid-studio" }
       ]
     },
     {
       "name": "社交账号",
-      "nameEn": "Social",
+      "nameEn": "Social profiles",
       "items": [
-        { "name": "Bilibili", "url": "https://space.bilibili.com/309278307", "desc": "视频与动态", "descEn": "Videos and posts" },
-        { "name": "YouTube", "url": "https://www.youtube.com/@lovewatermuzi", "desc": "视频频道", "descEn": "Video channel" },
-        { "name": "知乎", "url": "https://www.zhihu.com/people/love_water_blue", "desc": "文章与回答", "descEn": "Articles and answers" },
-        { "name": "掘金", "url": "https://juejin.cn/user/712139267643543", "desc": "技术文章", "descEn": "Tech articles" },
-        { "name": "博客园", "url": "https://www.cnblogs.com/ldsice", "desc": "技术博客", "descEn": "Tech blog" }
+        { "name": "Bilibili", "url": "https://space.bilibili.com/309278307", "desc": "视频与动态", "descEn": "Videos and posts", "nameEn": "Bilibili", "icon": "video" },
+        { "name": "YouTube", "url": "https://www.youtube.com/@lovewatermuzi", "desc": "视频频道", "descEn": "Video channel", "nameEn": "YouTube", "icon": "play" },
+        { "name": "知乎", "url": "https://www.zhihu.com/people/love_water_blue", "desc": "文章与回答", "descEn": "Articles and answers", "nameEn": "Zhihu", "icon": "chat" },
+        { "name": "掘金", "url": "https://juejin.cn/user/712139267643543", "desc": "技术文章", "descEn": "Tech articles", "nameEn": "Juejin", "icon": "code" },
+        { "name": "博客园", "url": "https://www.cnblogs.com/ldsice", "desc": "技术博客", "descEn": "Tech blog", "nameEn": "CNBlogs", "icon": "journal" }
       ]
     }
   ]

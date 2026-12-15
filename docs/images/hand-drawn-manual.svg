@@ -38,10 +38,10 @@
 
   <!-- 标题区 -->
   <g transform="translate(92,120)">
-    <text class="hk ink" x="0" y="0" font-size="72" font-weight="bold" filter="url(#handBig)">人间使用手册</text>
+    <text class="hk ink" x="0" y="0" font-size="72" font-weight="bold" filter="url(#handBig)">生活小抄</text>
     <path class="redline" d="M4 14 Q140 30 300 12" />
-    <text class="hk muted" x="6" y="48" font-size="20" letter-spacing="4">THE HUMAN MANUAL · 14 VOLUMES</text>
-    <text class="hk red" x="6" y="92" font-size="30" filter="url(#hand)">活得明白一点，坑踩得少一点。</text>
+    <text class="hk muted" x="6" y="48" font-size="20" letter-spacing="4">Life Notes · 16 VOLUMES</text>
+    <text class="hk red" x="6" y="92" font-size="30" filter="url(#hand)">第一次也没关系，翻一翻就有底。</text>
   </g>
 
   <!-- 右上涂鸦：打开的书 -->
@@ -56,8 +56,8 @@
   <!-- 统计徽章 -->
   <g transform="translate(92,250)" filter="url(#hand)">
     <path class="card" d="M0 0 Q60 -6 122 2 Q128 34 120 66 Q60 72 0 64 Q-6 32 0 0 Z"/>
-    <text class="tagnum" x="14" y="30" font-size="26">14</text><text class="tagdesc" x="52" y="29">册内容</text>
-    <text class="tagnum" x="14" y="56" font-size="26">2374</text><text class="tagdesc" x="78" y="55">条原则</text>
+    <text class="tagnum" x="14" y="30" font-size="26">16</text><text class="tagdesc" x="52" y="29">册内容</text>
+    <text class="tagnum" x="14" y="56" font-size="26">2522</text><text class="tagdesc" x="78" y="55">条指南</text>
 
     <path class="card" d="M146 0 Q206 -6 268 2 Q274 34 266 66 Q206 72 146 64 Q140 32 146 0 Z"/>
     <text class="tagnum" x="160" y="30" font-size="26">中 / EN</text><text class="tagdesc" x="160" y="56">双语可查</text>
@@ -66,7 +66,7 @@
     <text class="tagnum" x="306" y="30" font-size="26">100%</text><text class="tagdesc" x="306" y="56">开源可部署</text>
   </g>
 
-  <!-- 14 册主题卡片 -->
+  <!-- 16 册主题卡片 -->
   <g transform="translate(92,355)">
     <!-- row1 -->
     <g transform="translate(0,0)"><rect class="card" width="240" height="108" rx="6"/><text class="tagnum" x="14" y="28">01</text><text class="tagtitle" x="52" y="28">防骗与信息安全</text><text class="tagdesc" x="14" y="58">405 条 · 套路拆解与应急自救</text><path class="redline" d="M14 76 Q70 84 130 76"/></g>
@@ -84,8 +84,10 @@
     <g transform="translate(512,248)"><rect class="card" width="240" height="108" rx="6"/><text class="tagnum" x="14" y="28">11</text><text class="tagtitle" x="52" y="28">情绪与心理</text><text class="tagdesc" x="14" y="58">72 条 · 看清情绪与调节</text><path class="redline" d="M14 76 Q70 84 130 76"/></g>
     <g transform="translate(768,248)"><rect class="card" width="240" height="108" rx="6"/><text class="tagnum" x="14" y="28">12</text><text class="tagtitle" x="52" y="28">效率与工具</text><text class="tagdesc" x="14" y="58">72 条 · 清单与复盘方法</text><path class="redline" d="M14 76 Q70 84 130 76"/></g>
     <!-- row4 -->
-    <g transform="translate(128,372)"><rect class="card" width="240" height="108" rx="6"/><text class="tagnum" x="14" y="28">13</text><text class="tagtitle" x="52" y="28">育儿与家庭</text><text class="tagdesc" x="14" y="58">72 条 · 照护与家庭协作</text><path class="redline" d="M14 76 Q70 84 130 76"/></g>
-    <g transform="translate(384,372)"><rect class="card" width="240" height="108" rx="6"/><text class="tagnum" x="14" y="28">14</text><text class="tagtitle" x="52" y="28">出行与旅行</text><text class="tagdesc" x="14" y="58">72 条 · 出发准备与应急</text><path class="redline" d="M14 76 Q70 84 130 76"/></g>
+    <g transform="translate(0,372)"><rect class="card" width="240" height="108" rx="6"/><text class="tagnum" x="14" y="28">13</text><text class="tagtitle" x="52" y="28">育儿与家庭</text><text class="tagdesc" x="14" y="58">72 条 · 照护与家庭协作</text><path class="redline" d="M14 76 Q70 84 130 76"/></g>
+    <g transform="translate(256,372)"><rect class="card" width="240" height="108" rx="6"/><text class="tagnum" x="14" y="28">14</text><text class="tagtitle" x="52" y="28">出行与旅行</text><text class="tagdesc" x="14" y="58">72 条 · 出发准备与应急</text><path class="redline" d="M14 76 Q70 84 130 76"/></g>
+    <g transform="translate(512,372)"><rect class="card" width="240" height="108" rx="6"/><text class="tagnum" x="14" y="28">15</text><text class="tagtitle" x="52" y="28">社恐生存指南</text><text class="tagdesc" x="14" y="58">100 条 · 开口与应对</text><path class="redline" d="M14 76 Q70 84 130 76"/></g>
+    <g transform="translate(768,372)"><rect class="card" width="240" height="108" rx="6"/><text class="tagnum" x="14" y="28">16</text><text class="tagtitle" x="52" y="28">第一次生活指南</text><text class="tagdesc" x="14" y="58">48 条 · 第一次也能上手</text><path class="redline" d="M14 76 Q70 84 130 76"/></g>
   </g>
 
   <!-- 底部 -->

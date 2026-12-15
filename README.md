@@ -1,13 +1,11 @@
-# 人间使用手册 · THE HUMAN MANUAL
+# 生活小抄 · Life Notes
 
-> 活得明白一点，坑踩得少一点。
+> 第一次也没关系，翻一翻就有底。
 
-![人间使用手册内容总览](docs/images/hand-drawn-manual.svg)
-
-把十四类生活主题整理成一份格式统一、随时可查的内容集合。当前收录 **14 册、2374 条**，简体中文与英文双语。纯静态站点，可部署到 Vercel、Cloudflare Pages、GitHub Pages 或任意静态托管。
+一份免费开放的生活指南，陪你走过每个第一次。当前收录 **16 册、2522 条**，简体中文与英文双语，无需注册。纯静态站点，可部署到 Vercel、Cloudflare Pages、GitHub Pages 或任意静态托管。
 
 - 在线站点：<https://guide.020417.xyz/>
-- 源码仓库：<https://github.com/ice-a/human-manual>
+- 源码仓库：<https://github.com/ice-a/fde-human-manual>
 
 ## 页面预览
 
@@ -23,17 +21,36 @@
 
 ## 站点结构
 
-- **首页**：内容主题目录、使用方式、Issue 反馈区块（从 GitHub Gist 读取配置），以及「一言」组件；底部有「内容说明」入口。
-- **指南页**：每册按分类列出全部条目，支持搜索与展开/收起，条目只保留文字。
-- **关于页**：极简文字说明与自愿赞赏区块，仅在首页底部提供入口。
-- **导航**：顶部「我的站点」打开站内 `/#/sites` 页面，集中展示你的全部站点，支持搜索与分类。
+- 首页按标题、章节、标签和摘要跨册检索。点击搜索结果直接打开对应条目。网格、列表和收藏偏好保存在当前浏览器。
+- 指南页支持本册正文检索、章节跳转、展开与收起。单条链接格式为 `#/guide/<slug>/<id>`。
+- 关于页保留参考项目和自愿赞赏。首页提供反馈入口。
+- 桌面使用顶部导航，手机使用底部导航。支持深色模式和减少动态效果。
 
-站点与反馈配置在仓库根目录 `sites.json`、`poll.json`，同步到同一个公开 Gist（`0160c8ccd7781e3c88d33ed7bcbe6dc5`）：
+### 维护「我的站点」
 
-- 站点：`https://gist.githubusercontent.com/ice-a/0160c8ccd7781e3c88d33ed7bcbe6dc5/raw/9cb6a6f39787fd5a43ea5ff53885a18c07043224/sites.json`
-- 反馈：`https://gist.githubusercontent.com/ice-a/0160c8ccd7781e3c88d33ed7bcbe6dc5/raw/4972a84123c092fa522eda09e57a05eac5f2ba23/poll.json`
+在 `#/sites` 按分类、域名或 GitHub Pages 筛选网站。在 `#/sites/repos` 按用途浏览 GitHub 仓库，筛选非 Fork 仓库、精选 Fork 或有网站的项目。搜索支持中文、英文、网址、仓库名和 Fork 来源，多个关键词以空格分隔。
 
-直接编辑 Gist 里的 JSON 即可增删站点或改反馈文案，刷新页面生效，不用重新构建。`sites.json` 的 `groups[].items[]` 每项含 `name`、`url`、`desc`，可选 `nameEn`/`descEn`。`poll.json` 的 `issueUrl` 是新建 Issue 的地址（默认本项目 Issues/new），`formUrl` 可填金山文档收集表链接。
+主目录是仓库根目录的 `sites.json`。只收录准备公开的网址，不要放入后台、个人存储或带访问凭据的链接。仓库按 [ice-a 的公开项目](https://github.com/ice-a?tab=repositories) 整理，手动维护。添加网站或仓库时，在对应的 `groups[].items` 中增加一项：
+
+```json
+{
+  "name": "生活小抄",
+  "nameEn": "Life Notes",
+  "url": "https://guide.020417.xyz/",
+  "desc": "日常生活指南",
+  "descEn": "Everyday guides",
+  "icon": "book",
+  "repo": "ice-a/fde-human-manual",
+  "pages": "https://ice-a.github.io/fde-human-manual/"
+}
+```
+
+- `name` 必填。`url`（HTTPS 地址）和 `repo`（`ice-a/仓库名`）至少填一个。两者都填的项目会出现在两个视图中，不用重复录入。Fork 另填 `forkOf`，格式为 `上游作者/仓库名`。
+- `icon` 对应 `src/pages/Sites.tsx` 的图标名，省略时显示地球图标。Pages 已绑定自定义域名时，把正式地址放在 `url`，原地址放在 `pages`。
+- 网站失效但仓库仍公开时，删除 `url` 和 `pages`，保留 `repo`。没有仓库时移除整条记录，并清理空分组。
+- [公开 Gist](https://gist.github.com/ice-a/0160c8ccd7781e3c88d33ed7bcbe6dc5) 中的 `sites.json` 只补充新网址。加载失败时仍显示本地目录。网址、Pages 别名或仓库重复时保留本地条目。删除站点时同步清理 Gist；暂时不能同步的旧地址放在 `src/data/sites.ts` 的 `retired` 中。
+
+反馈配置见 `poll.json`。`issueUrl` 是新建 Issue 的地址，`formUrl` 可填金山文档收集表链接。
 
 ### 统一内容格式
 
@@ -65,8 +82,12 @@
 | 效率与工具 | 本站整理 | 72 | — | 原创 |
 | 育儿与家庭 | 本站整理 | 72 | — | 原创 |
 | 出行与旅行 | 本站整理 | 72 | — | 原创 |
+| 社恐生存指南 | 本站独立编写 | 100 | — | 原创 |
+| 第一次生活指南 | 本站整理 | 48 | — | 原创 |
 
-人情世故与投资两册按主题独立改写，不复制原始文字；其余来源册按各自许可全文收录。新增六册为本站原创主题，条目只保留文字，不含外链。
+「社恐生存指南」涵盖见面、接话、聚会、职场、个人边界、陪诊等十类场景。[知乎链接](https://zhuanlan.zhihu.com/p/237530546) 是选题线索，未引用其正文。「第一次生活指南」面向中国大陆常见场景，包括初次乘机、地铁、高铁、租住、就医和日常办事。部分条目附官方查询入口。
+
+运行 `npm run check:content` 核对各册的中英文条目编号、章节数和总数，并检查两册新内容的案例与标签。
 
 ### 站名与品牌
 
@@ -74,11 +95,11 @@
 
 ```ts
 export const site = {
-  name: '人间使用手册',
-  en: 'THE HUMAN MANUAL',
-  slogan: '活得明白一点，坑踩得少一点。',
-  sub: '十四册内容、两千多条生活原则。',
-  repo: 'https://github.com/ice-a/human-manual',
+  name: '生活小抄',
+  en: 'Life Notes',
+  slogan: '第一次也没关系，翻一翻就有底。',
+  sub: '一份免费开放的日常生活指南。',
+  repo: 'https://github.com/ice-a/fde-human-manual',
 }
 ```
 
@@ -129,7 +150,7 @@ Fork 本仓库 → Settings → Pages → Source 选 GitHub Actions。仓库已�
 ## 线上地址与自定义域名
 
 - 正式域名：https://guide.020417.xyz
-- GitHub Pages 默认地址：https://ice-a.github.io/human-manual/
+- GitHub Pages 默认地址：https://ice-a.github.io/fde-human-manual/
 
 Cloudflare 里只需加一条记录，且必须选 **DNS only（灰云）**：
 
@@ -150,8 +171,8 @@ Cloudflare 里只需加一条记录，且必须选 **DNS only（灰云）**：
 
 ## 发布文章
 
-- 通用版：`docs/文章-人间使用手册.md`
-- 小红书版：`docs/文章-人间使用手册-小红书版.md`
+- 通用版：`docs/文章-生活小抄.md`
+- 小红书版：`docs/文章-生活小抄-小红书版.md`
 - 配图：`docs/images/`
 
 两篇 Markdown 都用 `raw.githubusercontent.com` 直链引用截图，可直接粘贴到知乎 / CSDN；公众号需把图片下载后逐张上传。

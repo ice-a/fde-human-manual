@@ -6,7 +6,7 @@ export interface Quote {
 
 /** 网络不可用时的本地兜底，保证一言组件始终有内容。 */
 export const fallbackQuotes: Quote[] = [
-  { text: '认识自己，是一切指南的第一页。', from: '人间使用手册' },
+  { text: '认识自己，是一切指南的第一页。', from: '生活小抄' },
   { text: '慢三分钟，可能省三年。', from: '防骗与信息安全' },
   { text: '少犯一次错，等于多赚一次。', from: '高性价比生活' },
   { text: '关系对了，话才对。', from: '人情世故' },

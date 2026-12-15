@@ -66,9 +66,9 @@ export const references: Reference[] = [
 ]
 
 export const site = {
-  name: '人间使用手册',
-  en: 'THE HUMAN MANUAL',
-  slogan: '活得明白一点，坑踩得少一点。',
-  sub: '十四册内容、两千多条生活原则。',
-  repo: 'https://github.com/ice-a/human-manual',
+  name: '生活小抄',
+  en: 'Life Notes',
+  slogan: '第一次也没关系，翻一翻就有底。',
+  sub: '一份免费开放的日常生活指南。',
+  repo: 'https://github.com/ice-a/fde-human-manual',
 }

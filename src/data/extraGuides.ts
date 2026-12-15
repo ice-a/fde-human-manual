@@ -37,4 +37,16 @@ export const extraGuides: Guide[] = [
     longDesc: '证件、财物、支付与紧急联系方式是出行安全的基础，行程留余地才扛得住意外。',
     sourceName: '本站整理', sourceUrl: '', principles: [],
   },
+  {
+    slug: 'social-anxiety', no: '15', name: '社恐生存指南', en: 'Social Situations', mark: '聊',
+    desc: '打招呼、接话、拒绝和告别，给紧张时的自己一句参考。',
+    longDesc: '想去聚会又怕冷场，电话拨到一半又挂断。挑一个眼下的场景，把示例换成你习惯的说法就好。',
+    sourceName: '本站独立编写', sourceUrl: 'https://zhuanlan.zhihu.com/p/237530546', principles: [],
+  },
+  {
+    slug: 'first-times', no: '16', name: '第一次生活指南', en: 'Everyday Firsts', mark: '初',
+    desc: '坐飞机、乘地铁、去医院，第一次也知道下一步怎么走。',
+    longDesc: '从出发前的准备到现场怎么开口，按中国大陆常见流程整理。具体要求以当地机构和现场通知为准。',
+    sourceName: '本站整理', sourceUrl: '', principles: [],
+  },
 ]
